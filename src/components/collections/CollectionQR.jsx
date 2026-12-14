@@ -2,9 +2,9 @@ import { Link } from "react-router-dom";
 import { projects } from "../../data/projects";
 
 function CollectionQR() {
-  const visibleCollections = projects.filter(
-    (project) => project.collection
-  ).slice(0, 3);
+  const visibleCollections = projects
+    .filter((project) => project.collection)
+    .slice(0, 3);
 
   return (
     <section
@@ -16,9 +16,7 @@ function CollectionQR() {
 
         <header className="mb-[clamp(45px,5vw,70px)] grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,1fr)_280px] md:gap-20">
           <div className="max-w-[900px]">
-            <span className="archive-meta mb-7 block">
-              06 / COLLECTIONS
-            </span>
+            <span className="archive-meta mb-7 block">06 / COLLECTIONS</span>
 
             <h2 className="m-0 font-[var(--font-display)] text-[clamp(4rem,7vw,7.5rem)] font-medium leading-[0.8] tracking-[-0.05em]">
               Small things,
